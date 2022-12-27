@@ -45,6 +45,10 @@ Gfarm file system is free software.  Although there are several documents and it
   * [gfarm-gridftp-dsi](https://github.com/oss-tsukuba/gfarm-gridftp-dsi/) - [GridFTP](http://toolkit.globus.org/toolkit/docs/latest-stable/gridftp/) server plugin to access a Gfarm filesytem via GridFTP
   * [gfarm-zabbix](https://github.com/oss-tsukuba/gfarm-zabbix/) - [Zabbix](http://www.zabbix.com/) plugin to monitor a Gfarm filesystem
 
+## Mailing Lists
+
+  * https://sourceforge.net/p/gfarm/mailman/
+
 ## Related Software
 
   * [WebGfarm](https://github.com/fuyumacha/mod_webgfarm/) - [apache httpd](http://httpd.apache.org/) module to access a Gfarm filesystem via HTTP
