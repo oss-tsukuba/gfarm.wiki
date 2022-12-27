@@ -35,7 +35,7 @@ The purposes of using tickets are as follows. And a new ticket must be created i
 
 ## things to be written in your commit log
 
-  * please write corresponding ticket number in your commit log. (e.g. "[#453]")  
+  * please write corresponding ticket number in your commit log. (e.g. [#453](https://github.com/oss-tsukuba/gfarm/issues/453))  
 because most important thing for commit logs is to record your intention. your change itself can be known by "svn diff", but your intention often cannot be. the best way to record your intention is to write ticket number, because it's possible to see multiple related commits about the intention by looking at the ticket.  
 It's recommended to record ticket summary as well as ticket number in your commit log. although the summary part is somewhat redundant, this is useful for the following reasons:
     * readers of commit logs can understand your intention without looking at the ticket.
@@ -44,7 +44,7 @@ It's recommended to record ticket summary as well as ticket number in your commi
 
 ## things to do after commit
 
-  * please record your changeset number (e.g."[r6850]") in the comment field of the corresponding ticket.
+  * please record your commit ID (e.g. [commit 28f2d5430](https://github.com/oss-tsukuba/gfarm/commit/28f2d5430)) in the comment field of the corresponding ticket.
 
 ## miscellaneous notes
 
@@ -57,7 +57,7 @@ i.e. use the following version, or just use Ubuntu 12.04 to invoke autoreconf:
 
 ## obsolete tickets
 
-There are obsolete bug databases which had been used before migrating to the Trac tickets:
+There are obsolete bug databases which had been used before migrating to the [GitHub issues](https://github.com/oss-tsukuba/gfarm/issues):
 
   * [Bugs](https://sourceforge.net/tracker/?group_id=172718&atid=862742&status=1&limit=100) (e.g. [gfarm-bug:2009543](https://sourceforge.net/tracker/?func=detail&group_id=172718&atid=862742&aid=2009543) )
   * [Feature Requests](https://sourceforge.net/tracker/?group_id=172718&atid=862745&status=1&limit=100) (e.g. [gfarm-feature-request:1687856](https://sourceforge.net/tracker/?func=detail&group_id=172718&atid=862745&aid=1687856) )
