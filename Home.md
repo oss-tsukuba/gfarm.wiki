@@ -16,13 +16,13 @@ Gfarm file system is free software.  Although there are several documents and it
 
   * [gfarm](https://github.com/oss-tsukuba/gfarm/releases) - Gfarm filesystem servers and CLI clients
   * [gfarm2fs](https://github.com/oss-tsukuba/gfarm2fs/releases) - a Gfarm filesystem client, based on [FUSE](http://fuse.sourceforge.net/)
-  * [gfarm-hadoop](https://github.com/oss-tsukuba/gfarm-hadoop/releases) - [Hadoop](https://hadoop.apache.org/) plugin to use Gfarm as Hadoop storage
-  * [gfarm-samba](https://github.com/oss-tsukuba/gfarm-samba/releases) - [Samba](https://www.samba.org/) plugin to access a Gfarm filesystem via samba server
-  * [gfarm-mpiio](https://github.com/oss-tsukuba/gfarm-mpiio/releases) - Patch to [MPICH](http://www.mpich.org/) and [MVAPICH](http://mvapich.cse.ohio-state.edu/) to access a Gfarm filesystem via MPI-IO
+  * [gfarm-hadoop](https://github.com/oss-tsukuba/gfarm-hadoop/tags) - [Hadoop](https://hadoop.apache.org/) plugin to use Gfarm as Hadoop storage
+  * [gfarm-samba](https://github.com/oss-tsukuba/gfarm-samba/tags) - [Samba](https://www.samba.org/) plugin to access a Gfarm filesystem via samba server
+  * [gfarm-mpiio](https://github.com/oss-tsukuba/gfarm-mpiio/tags) - Patch to [MPICH](http://www.mpich.org/) and [MVAPICH](http://mvapich.cse.ohio-state.edu/) to access a Gfarm filesystem via MPI-IO
   * [gfarm-gridftp-dsi](https://github.com/oss-tsukuba/gfarm-gridftp-dsi/releases) - [GridFTP](http://toolkit.globus.org/toolkit/docs/latest-stable/gridftp/) server plugin to access a Gfarm filesytem via GridFTP
-  * [gfarm-s3-minio](https://github.com/oss-tsukuba/gfarm-s3-minio/releases) - a fork of [MinIO](https://github.com/minio/minio) to provide S3 API for Gfarm
-  * [gfarm-s3-minio-web](https://github.com/oss-tsukuba/gfarm-s3-minio-web/releases) - a web server to manage a [gfarm-s3-minio](https://github.com/oss-tsukuba/gfarm-s3-minio) server
-  * [nextcloud-gfarm](https://github.com/oss-tsukuba/nextcloud-gfarm/releases) - [Nextcloud container](https://github.com/nextcloud/docker) that uses Gfarm as backend storage.
+  * [gfarm-s3-minio](https://github.com/oss-tsukuba/gfarm-s3-minio/tags) - a fork of [MinIO](https://github.com/minio/minio) to provide S3 API for Gfarm
+  * [gfarm-s3-minio-web](https://github.com/oss-tsukuba/gfarm-s3-minio-web/tags) - a web server to manage a [gfarm-s3-minio](https://github.com/oss-tsukuba/gfarm-s3-minio) server
+  * [nextcloud-gfarm](https://github.com/oss-tsukuba/nextcloud-gfarm/tags) - [Nextcloud container](https://github.com/nextcloud/docker) that uses Gfarm as backend storage.
   * [gfarm-spack](https://github.com/oss-tsukuba/gfarm-spack/releases) - [Spack](https://spack.io/) repository for Gfarm file system
   * [gfarm-zabbix](https://github.com/oss-tsukuba/gfarm-zabbix/releases) - [Zabbix](http://www.zabbix.com/) plugin to monitor a Gfarm filesystem
 
