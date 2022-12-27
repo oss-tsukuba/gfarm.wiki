@@ -4,20 +4,18 @@
 
 ### gfarm_v2
 
-We are currently maintaining the following 4 branches about gfarm_v2
+We are currently maintaining the following 2 branches about gfarm_v2
 
-  * trunk (for gfarm-3.0.0 release) - updates are suspended for now
-  * branches/2.8 (for gfarm-2.8.0 release)
-  * branches/2.7 (for gfarm-2.7.X release)
-  * branches/2.6 (for gfarm-2.6.X release)
+  * [2.8](https://github.com/oss-tsukuba/gfarm/tree/2.8) (for gfarm-2.8.0 release)
+  * [2.7](https://github.com/oss-tsukuba/gfarm/tree/2.7) (for gfarm-2.7.X release)
 
-If you are fixing bugs, all of those branches (except trunk) must be fixed.  
-Also, you have to create a ticket to show the change to their roadmap pages correctly:
+If you are fixing bugs, all of above branches must be fixed. 
 
-* https://sourceforge.net/p/gfarm/tickets/milestone/gfarm-2.7.12/
-* https://sourceforge.net/p/gfarm/tickets/milestone/gfarm-2.6.27/
+The following branches are out of date but will be updated in the future:
 
-All changes on the 2.6 branch should be be incorporated into the 2.7 branch and the 2.8 branch.
+  * [master](https://github.com/oss-tsukuba/gfarm/tree/master) (for gfarm-3.0.0 release) - updates are suspended for now
+  * [2.9](https://github.com/oss-tsukuba/gfarm/tree/2.9) (for gfarm-2.9.0 release) - updates are suspended for now
+
 All changes on the 2.7 branch should be be incorporated into the 2.8 branch.
 
 ## things to do before commit
@@ -25,10 +23,13 @@ All changes on the 2.7 branch should be be incorporated into the 2.8 branch.
   * check your changes by using [wiki:checkpatch](checkpatch)
   * fix all warnings, except "warning: ignoring #pragma omp"
   * run the regression tests under the regress directory
-  * if your change is a new feature, or a bug fix against already released version, please create a new ticket for the change.  
-if your change is a bug fix to a new feature, and the new feature has not included in any released version yet, you don't have to create a ticket for the bug fix, because you can use an existing ticket about the new feature to record the change.  
-if your change is really trivial one (e.g. fixing typo, general indentation fix), you don't have to create a new ticket, but it's recommended to record the change to an existing ticket about the changed part.  
-the purpose of using ticket is the followings, and creating new ticket is necessary for the 1.
+  * if your change is ....
+    * if your change is a new feature, or a bug fix against already released version, please create a new ticket for the change.  
+    * if your change is a bug fix to a new feature, and the new feature has not included in any released version yet, you don't have to create a ticket for the bug fix, because you can use an existing ticket about the new feature to record the change.  
+    * if your change is really trivial one (e.g. fixing typo, general indentation fix), you don't have to create a new ticket, but it's recommended to record the change to an existing ticket about the changed part.
+
+The purposes of using tickets are as follows. And a new ticket must be created in case of 1.
+
     1. to show users new features and bug fixes in the [roadmap](/apps/trac/gfarm/roadmap) page.
     2. to track changes about a specific intention for development purpose
 
@@ -63,13 +64,3 @@ There are obsolete bug databases which had been used before migrating to the Tra
   * [Patches](https://sourceforge.net/tracker/?group_id=172718&atid=862744&status=1&limit=100) (e.g. [gfarm-patch:1234567](https://sourceforge.net/tracker/?func=detail&group_id=172718&atid=862744&aid=1234567) )
   * [Support Requests](https://sourceforge.net/tracker/?group_id=172718&atid=862743&status=1&limit=100) (e.g. [gfarm-support-request:2029906](https://sourceforge.net/tracker/?func=detail&group_id=172718&atid=862743&aid=2029906))
   * [Japanese ()](http://datafarm.apgrid.org/bugzilla-ja/buglist.cgi?&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED) (e.g. [gfarm-bugzilla-ja:82](http://datafarm.apgrid.org/bugzilla-ja/show_bug.cgi?id=82))
-
-## Starting Points
-
-  * [WikiFormatting] \-- detailed description of Wiki formatting commands
-  * [TracGuide] \-- Built-in Documentation
-  * [The Trac project](http://trac.edgewall.org/) \-- Trac Open Source Project
-  * [Trac FAQ](http://trac.edgewall.org/wiki/TracFaq) \-- Frequently Asked Questions
-  * [TracSupport] \-- Trac Support
-
-For a complete list of local wiki pages, see [TitleIndex].
