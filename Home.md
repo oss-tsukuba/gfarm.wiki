@@ -3,9 +3,11 @@
 [lang:Japanese](http://oss-tsukuba.org/software/gfarm)
 
 Gfarm file system is a network shared file system that supports scalable I/O performance in distributed environment. It can federate local disks of network-connected PCs and compute nodes in several clusters.
-[[download_button]]
 
-[DOWNLOAD gfarm2fs, etc](https://sourceforge.net/projects/gfarm/files/)
+## Download
+
+ * [gfarm](https://github.com/oss-tsukuba/gfarm/releases)
+ * [gfarm2fs](https://github.com/oss-tsukuba/gfarm2fs/releases)
 
 * * *
 
@@ -35,13 +37,13 @@ Gfarm file system is free software.  Although there are several documents and it
 
 ## Software components
 
-  * [gfarm_v2](https://sourceforge.net/projects/gfarm/files/gfarm_v2/) - Gfarm filesystem servers and CLI clients
-  * [gfarm2fs](https://sourceforge.net/projects/gfarm/files/gfarm2fs/) - a Gfarm filesystem client, based on [FUSE](http://fuse.sourceforge.net/)
-  * [gfarm_hadoop](https://sourceforge.net/projects/gfarm/files/gfarm_hadoop/) - [Hadoop](https://hadoop.apache.org/) plugin to use Gfarm as Hadoop storage
-  * [gfarm_samba](https://sourceforge.net/projects/gfarm/files/gfarm_samba/) - [Samba](https://www.samba.org/) plugin to access a Gfarm filesystem via samba server
-  * [gfarm_mpiio](https://sourceforge.net/projects/gfarm/files/gfarm_mpiio/) - Patch to [MPICH](http://www.mpich.org/) and [MVAPICH](http://mvapich.cse.ohio-state.edu/) to access a Gfarm filesystem via MPI-IO
-  * [gfarm_gridftp_dsi](https://sourceforge.net/projects/gfarm/files/gfarm_gridftp_dsi/) - [GridFTP](http://toolkit.globus.org/toolkit/docs/latest-stable/gridftp/) server plugin to access a Gfarm filesytem via GridFTP
-  * [gfarm_zabbix](https://sourceforge.net/projects/gfarm/files/gfarm_zabbix/) - [Zabbix](http://www.zabbix.com/) plugin to monitor a Gfarm filesystem
+  * [gfarm](https://github.com/oss-tsukuba/gfarm/) - Gfarm filesystem servers and CLI clients
+  * [gfarm2fs](https://github.com/oss-tsukuba/gfarm2fs/) - a Gfarm filesystem client, based on [FUSE](http://fuse.sourceforge.net/)
+  * [gfarm-hadoop](https://github.com/oss-tsukuba/gfarm-hadoop/) - [Hadoop](https://hadoop.apache.org/) plugin to use Gfarm as Hadoop storage
+  * [gfarm-samba](https://github.com/oss-tsukuba/gfarm-samba/) - [Samba](https://www.samba.org/) plugin to access a Gfarm filesystem via samba server
+  * [gfarm-mpiio](https://github.com/oss-tsukuba/gfarm-mpiio/) - Patch to [MPICH](http://www.mpich.org/) and [MVAPICH](http://mvapich.cse.ohio-state.edu/) to access a Gfarm filesystem via MPI-IO
+  * [gfarm-gridftp-dsi](https://github.com/oss-tsukuba/gfarm-gridftp-dsi/) - [GridFTP](http://toolkit.globus.org/toolkit/docs/latest-stable/gridftp/) server plugin to access a Gfarm filesytem via GridFTP
+  * [gfarm-zabbix](https://github.com/oss-tsukuba/gfarm-zabbix/) - [Zabbix](http://www.zabbix.com/) plugin to monitor a Gfarm filesystem
 
 ## Related Software
 
