@@ -1,8 +1,8 @@
 # checkpatch.pl for gfarm project
 
-[checkpatch.pl](checkpatch/attachment/checkpatch.pl) is modified version of linux kernel's checkpatch.pl script for gfarm project. 
+[checkpatch.pl](https://github.com/oss-tsukuba/gfarm/blob/2.8/util/checkpatch/checkpatch.pl) is modified version of linux kernel's checkpatch.pl script for gfarm project. 
 
-Change summary from [original](checkpatch/attachment/checkpatch.pl.orig) (from linux kernel git ab658321f):
+Change summary from [original](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/scripts/checkpatch.pl?id=ab658321f) (from linux kernel git ab658321f):
 
   * check return values are surrounded by parentheses 
   * don't check assignment in condition 
