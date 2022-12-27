@@ -21,5 +21,5 @@ Change summary from [original](https://git.kernel.org/pub/scm/linux/kernel/git/t
 
   * check before commit 
         
-        $ env LANG=C svn diff | checkpatch.pl -
+        $ git diff | checkpatch.pl -
         
