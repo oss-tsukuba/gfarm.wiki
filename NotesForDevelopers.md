@@ -20,7 +20,7 @@ All changes on the 2.7 branch should be be incorporated into the 2.8 branch.
 
 ## things to do before commit
 
-  * check your changes by using [wiki:checkpatch](checkpatch)
+  * check your changes by using [checkpatch](checkpatch)
   * fix all warnings, except "warning: ignoring #pragma omp"
   * run the regression tests under the regress directory
   * if your change is ....
@@ -30,8 +30,8 @@ All changes on the 2.7 branch should be be incorporated into the 2.8 branch.
 
 The purposes of using tickets are as follows. And a new ticket must be created in case of 1.
 
-    1. to show users new features and bug fixes in the [roadmap](/apps/trac/gfarm/roadmap) page.
-    2. to track changes about a specific intention for development purpose
+1. to show users new features and bug fixes in the [milestone](https://github.com/oss-tsukuba/gfarm/milestones) page.
+2. to track changes about a specific intention for development purpose
 
 ## things to be written in your commit log
 
