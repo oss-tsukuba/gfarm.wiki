@@ -43,6 +43,10 @@ Gfarm file system is free software.  Although there are several documents and it
   * [gfarm-samba](https://github.com/oss-tsukuba/gfarm-samba/) - [Samba](https://www.samba.org/) plugin to access a Gfarm filesystem via samba server
   * [gfarm-mpiio](https://github.com/oss-tsukuba/gfarm-mpiio/) - Patch to [MPICH](http://www.mpich.org/) and [MVAPICH](http://mvapich.cse.ohio-state.edu/) to access a Gfarm filesystem via MPI-IO
   * [gfarm-gridftp-dsi](https://github.com/oss-tsukuba/gfarm-gridftp-dsi/) - [GridFTP](http://toolkit.globus.org/toolkit/docs/latest-stable/gridftp/) server plugin to access a Gfarm filesytem via GridFTP
+  * [gfarm-s3-minio](https://github.com/oss-tsukuba/gfarm-s3-minio) - a fork of [MinIO](https://github.com/minio/minio) to provide S3 API for Gfarm
+  * [gfarm-s3-minio-web](https://github.com/oss-tsukuba/gfarm-s3-minio-web) - a web server to manage a [gfarm-s3-minio](https://github.com/oss-tsukuba/gfarm-s3-minio) server
+  * [nextcloud-gfarm](https://github.com/oss-tsukuba/nextcloud-gfarm) - [Nextcloud container](https://github.com/nextcloud/docker) that uses Gfarm as backend storage.
+  * [gfarm-spack](https://github.com/oss-tsukuba/gfarm-spack) - [Spack](https://spack.io/) repository for Gfarm file system
   * [gfarm-zabbix](https://github.com/oss-tsukuba/gfarm-zabbix/) - [Zabbix](http://www.zabbix.com/) plugin to monitor a Gfarm filesystem
 
 ## Mailing Lists
